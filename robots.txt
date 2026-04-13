@@ -1,0 +1,18 @@
+# Block a specific folder for Googlebot
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+# Allow GPTBot (ChatGPT crawler)
+User-agent: GPTBot
+Allow: /
+
+# Allow Common Crawl bot
+User-agent: CCBot
+Allow: /
+
+# Allow all other crawlers
+User-agent: *
+Allow: /
+
+# Sitemap to guide crawlers
+Sitemap: https://acesoft.ca/sitemap.xml

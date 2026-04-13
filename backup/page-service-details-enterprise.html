@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Acesoft Enterprise Web Application</title>
+    <!-- Stylesheets -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/responsive.css" rel="stylesheet" />
+
+    <link rel="shortcut icon" href="images/logo-2.png" type="image/x-icon" />
+    <link rel="icon" href="images/logo-2.png" type="image/x-icon" />
+
+    <!-- Responsive -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"
+    />
+    <!--[if lt IE 9
+      ]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script
+    ><![endif]-->
+    <!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+  </head>
+
+  <body>
+    <div class="page-wrapper">
+      <!-- Preloader -->
+            <!-- <div class="preloader"></div> -->
+
+      <!-- Main Header-->
+      <header class="main-header header-style-one">
+        <!-- Header Top -->
+        <div class="inner-container"> 
+          <div class="top-left"> 
+            <!-- Info List --> 
+            <ul class="list-style-one"> 
+              <li> 
+                <i class="fa fa-envelope"></i> 
+                <a href="mailto:info@acesoft.ca">info@acesoft.ca</a> 
+              </li>
+              
+              <li> 
+                <i class="fa-solid fa-certificate"></i> ISO 9001 Certified 
+              </li> 
+              <li> 
+                <i class="fa-solid fa-certificate"></i> ISO 27001 Certified 
+              </li> 
+              <li> 
+                <i class="fa fa-map-marker"></i> 
+                <span class="country">
+                  <svg class="flag-icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Canada Flag -->
+                    <rect fill="#f00" height="512" width="512"/>
+                    <rect fill="#fff" height="256" width="512" y="128"/>
+                    <path d="m128 352 56-56h-48l24-48-32 16-16-32-16 32-32-16 24 48h-48l56 56z" fill="#f00"/>
+                  </svg>
+                  Canada
+                </span>, 
+                <span class="country">
+                  <svg class="flag-icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <!-- India Flag -->
+                    <rect fill="#f93" height="170.7" width="512"/>
+                    <rect fill="#fff" height="170.7" width="512" y="170.7"/>
+                    <rect fill="#128807" height="170.7" width="512" y="341.3"/>
+                    <circle cx="256" cy="256" fill="#008" r="42.7"/>
+                    <circle cx="256" cy="256" fill="#fff" r="35"/>
+                    <circle cx="256" cy="256" fill="#008" r="8.5"/>
+                    <g fill="#008">
+                      <circle cx="256" cy="212.5" r="5"/>
+                      <circle cx="299.5" cy="256" r="5"/>
+                      <circle cx="256" cy="299.5" r="5"/>
+                      <circle cx="212.5" cy="256" r="5"/>
+                    </g>
+                  </svg>
+                  India
+                </span>, 
+                <span class="country">
+                  <svg class="flag-icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <!-- UAE Flag -->
+                    <rect fill="#00732f" height="170.7" width="512"/>
+                    <rect fill="#fff" height="170.7" width="512" y="170.7"/>
+                    <rect fill="#000" height="170.7" width="512" y="341.3"/>
+                    <rect fill="#f00" height="512" width="170.7"/>
+                  </svg>
+                  UAE
+                </span>, 
+                <span class="country">
+                  <svg class="flag-icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <!-- USA Flag -->
+                    <rect fill="#fff" height="512" width="512"/>
+                    <g fill="#bf0a30">
+                      <rect height="39.4" width="512" y="0"/>
+                      <rect height="39.4" width="512" y="78.8"/>
+                      <rect height="39.4" width="512" y="157.5"/>
+                      <rect height="39.4" width="512" y="236.3"/>
+                      <rect height="39.4" width="512" y="315"/>
+                      <rect height="39.4" width="512" y="393.8"/>
+                      <rect height="39.4" width="512" y="472.5"/>
+                    </g>
+                    <rect fill="#002868" height="275.7" width="275.7"/>
+                    <g fill="#fff">
+                      <circle cx="27.6" cy="27.6" r="10"/>
+                      <circle cx="82.7" cy="27.6" r="10"/>
+                      <circle cx="137.8" cy="27.6" r="10"/>
+                      <circle cx="193" cy="27.6" r="10"/>
+                      <circle cx="248.1" cy="27.6" r="10"/>
+                      <circle cx="55.1" cy="55.1" r="10"/>
+                      <circle cx="110.3" cy="55.1" r="10"/>
+                      <circle cx="165.4" cy="55.1" r="10"/>
+                      <circle cx="220.5" cy="55.1" r="10"/>
+                      <circle cx="27.6" cy="82.7" r="10"/>
+                      <circle cx="82.7" cy="82.7" r="10"/>
+                      <circle cx="137.8" cy="82.7" r="10"/>
+                      <circle cx="193" cy="82.7" r="10"/>
+                      <circle cx="248.1" cy="82.7" r="10"/>
+                      <circle cx="55.1" cy="110.3" r="10"/>
+                      <circle cx="110.3" cy="110.3" r="10"/>
+                      <circle cx="165.4" cy="110.3" r="10"/>
+                      <circle cx="220.5" cy="110.3" r="10"/>
+                      <circle cx="27.6" cy="137.8" r="10"/>
+                      <circle cx="82.7" cy="137.8" r="10"/>
+                      <circle cx="137.8" cy="137.8" r="10"/>
+                      <circle cx="193" cy="137.8" r="10"/>
+                      <circle cx="248.1" cy="137.8" r="10"/>
+                      <circle cx="55.1" cy="165.4" r="10"/>
+                      <circle cx="110.3" cy="165.4" r="10"/>
+                      <circle cx="165.4" cy="165.4" r="10"/>
+                      <circle cx="220.5" cy="165.4" r="10"/>
+                      <circle cx="27.6" cy="193" r="10"/>
+                      <circle cx="82.7" cy="193" r="10"/>
+                      <circle cx="137.8" cy="193" r="10"/>
+                      <circle cx="193" cy="193" r="10"/>
+                      <circle cx="248.1" cy="193" r="10"/>
+                      <circle cx="55.1" cy="220.5" r="10"/>
+                      <circle cx="110.3" cy="220.5" r="10"/>
+                      <circle cx="165.4" cy="220.5" r="10"/>
+                      <circle cx="220.5" cy="220.5" r="10"/>
+                      <circle cx="27.6" cy="248.1" r="10"/>
+                      <circle cx="82.7" cy="248.1" r="10"/>
+                      <circle cx="137.8" cy="248.1" r="10"/>
+                      <circle cx="193" cy="248.1" r="10"/>
+                      <circle cx="248.1" cy="248.1" r="10"/>
+                    </g>
+                  </svg>
+                  USA,
+                </span> 
+                <span class="country">
+                  <svg class="flag-icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <!-- UK Flag -->
+                    <rect fill="#012169" height="512" width="512"/>
+                    <path d="M0 0l512 512M512 0L0 512" stroke="#fff" stroke-width="102.4"/>
+                    <path d="M256 0v512M0 256h512" stroke="#fff" stroke-width="102.4"/>
+                    <path d="M0 0l512 512M512 0L0 512" stroke="#c8102e" stroke-width="68.3"/>
+                    <path d="M256 0v512M0 256h512" stroke="#c8102e" stroke-width="68.3"/>
+                  </svg>
+                  UK
+                </span>
+              </li> 
+            </ul> 
+          </div>
+        
+          <div class="top-right"> 
+            <ul class="useful-links"> 
+              <li><a href="page-contact.html">Contact</a></li> 
+            </ul>
+            <!-- Social icons commented out in original code -->
+          </div> 
+        </div>
+        <!-- Header Top -->
+
+        <div class="header-lower">
+          <div class="container-fluid">
+            <!-- Main box -->
+            <div class="main-box">
+              <div class="logo-box">
+                <div class="logo">
+                  <a href="index.html"
+                    ><img src="images/logo.png" alt="" title="Tronis"
+                  /></a>
+                </div>
+              </div>
+
+              <!--Nav Box-->
+              <div class="nav-outer nav-outer--padding">
+                <nav class="nav main-menu">
+                  <ul class="navigation">
+                    <li>
+                      <a href="index.html" 
+                        >Home</a
+                      >
+                    </li>
+
+                    <li class="dropdown">
+                      <a href="#">Solutions</a>
+                      <ul>
+                        <li>
+                          <a href="page-service-details-enterprise.html" class="acesoft-nav-current-link"
+                            >Enterprise Web applications</a
+                          >
+                        </li>
+                        <li>
+                          <a href="page-service-details-mobile-app.html"
+                            >Mobile Applications Development</a
+                          >
+                        </li>
+                        <li>
+                          <a href="page-service-details-hire.html"
+                            >Hire expert developers and QAs</a
+                          >
+                        </li>
+                        <li>
+                          <a href="page-service-details-certified-dev.html">
+                            Certified AI Developer</a
+                          >
+                        </li>
+                        <li>
+                          <a href="page-service-details-outsoursing.html">
+                            Business Process outsourcing</a
+                          >
+                        </li>
+                        <li>
+                          <a href="page-service-details-sap.html">
+                            SAP development & maintenance</a
+                          >
+                        </li>
+                      </ul>
+                    </li>
+
+                    <li>
+                      <a href="page-service-details-AI.html"
+                        >Artificial Intelligence</a
+                      >
+                    </li>
+                    <li>
+                      <a href="page-service-details-customer-service.html"
+                        >Customer Service</a
+                      >
+                    </li>
+
+                    <li><a href="page-contact.html">Get in Touch</a></li>
+                  </ul>
+                </nav>
+
+                <!--Nav Box-->
+
+                <!-- Main Menu End-->
+              </div>
+
+              <div class="outer-box outer-box--padding">
+                <!-- <div class="ui-btn-outer">
+                  <button class="ui-btn ui-btn search-btn">
+                    <span class="icon lnr lnr-icon-search"></span>
+                  </button>
+                </div> -->
+
+                <a href="tel:+1519 808 1000" class="info-btn">
+                  <i class="icon fa fa-phone"></i>
+                  <small>Call Anytime</small>+1519 808 1000
+                </a>
+
+                <!-- Mobile Nav toggler -->
+                <div class="mobile-nav-toggler">
+                  <span class="icon lnr-icon-bars"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Menu  -->
+        <div class="mobile-menu">
+          <div class="menu-backdrop"></div>
+
+          <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
+          <nav class="menu-box">
+            <div class="upper-box">
+              <div class="nav-logo">
+                <a href="index.html"
+                  ><img src="images/logo-2.png" alt="" title=""
+                /></a>
+              </div>
+              <div class="close-btn"><i class="icon fa fa-times"></i></div>
+            </div>
+
+            <ul class="navigation clearfix">
+              <!--Keep This Empty / Menu will come through Javascript-->
+            </ul>
+            <ul class="contact-list-one">
+              <li>
+                <!-- Contact Info Box -->
+                <div class="contact-info-box">
+                  <i class="icon lnr-icon-phone-handset"></i>
+                  <span class="title">Call Now</span>
+                  <a href="tel:+1519 808 1000">+1519 808 1000</a>
+                </div>
+              </li>
+              <li>
+                <!-- Contact Info Box -->
+                <div class="contact-info-box">
+                  <span class="icon lnr-icon-envelope1"></span>
+                  <span class="title">Send Email</span>
+                  <a href="mailto:info@acesoft.ca">info@acesoft.ca</a>
+                </div>
+              </li>
+              <li>
+                <!-- Contact Info Box -->
+                <div class="contact-info-box">
+                  <span class="icon lnr-icon-clock"></span>
+                  <span class="title">Send Email</span>
+                  Mon - Sat 8:00 - 6:30, Sunday - CLOSED
+                </div>
+              </li>
+            </ul>
+
+            <!-- <ul class="social-links">
+              <li>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+              </li>
+            </ul> -->
+          </nav>
+        </div>
+        <!-- End Mobile Menu -->
+
+        <!-- Header Search -->
+        <div class="search-popup">
+          <span class="search-back-drop"></span>
+          <button class="close-search">
+            <span class="fa fa-times"></span>
+          </button>
+
+          <div class="search-inner">
+            <form method="post" action="#" onsubmit="return performSearch()">
+              <div class="form-group">
+                <input
+                  type="search"
+                  name="search-field"
+                  value=""
+                  placeholder="Search..."
+                  required=""
+                />
+                <button type="submit"><i class="fa fa-search"></i></button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <!-- End Header Search -->
+
+        <!-- Sticky Header  -->
+        <div class="sticky-header">
+          <div class="auto-container">
+            <div class="inner-container">
+              <!--Logo-->
+              <div class="logo">
+                <a href="index.html" title=""
+                  ><img src="images/logo-2.png" alt="" title=""
+                /></a>
+              </div>
+
+              <!--Right Col-->
+              <div class="nav-outer">
+                <!-- Main Menu -->
+                <nav class="main-menu">
+                  <div class="navbar-collapse show collapse clearfix">
+                    <ul class="navigation clearfix">
+                      <!--Keep This Empty / Menu will come through Javascript-->
+                    </ul>
+                  </div>
+                </nav>
+                <!-- Main Menu End-->
+
+                <!--Mobile Navigation Toggler-->
+                <div class="mobile-nav-toggler">
+                  <span class="icon lnr-icon-bars"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- End Sticky Menu -->
+      </header>
+      <!--End Main Header -->
+
+      <!-- Start main-content -->
+      <section
+        class="page-title"
+        style="background-image: url(images/background/page-title.jpg)"
+      >
+        <div class="auto-container">
+          <div class="title-outer"></div>
+        </div>
+      </section>
+      <section class="acesoft-page-title">
+        <div class="row text-center">
+          <div class="col-lg-12">
+            <h1>Enterprise Applications</h1>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us Two -->
+      <section class="why-choose-us-two pt-0">
+        <div class="auto-container">
+          <div class="sec-title">
+            <br /><br />
+            <div class="row">
+              <div class="col-lg-6">
+                <h2>Seamless Solutions for your Enterprise Applications</h2>
+              </div>
+              <div class="col-lg-6 d-flex justify-content-end">
+                <div class="text">
+                  At Acesoft, we take responsibility for understanding our
+                  customer's business requirements. We develop solutions for
+                  online businesses to provide online platforms. We provide
+                  comprehensive website development services, covering design
+                  and development across various platforms.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div
+              class="content-column col-xl-6 col-lg-7 col-md-12 col-sm-12 order-2 wow fadeInRight"
+              data-wow-delay="600ms"
+            >
+              <div class="inner-column">
+                <!-- Feature Block Six -->
+                <div class="feature-block-six">
+                  <div class="inner-box">
+                    <span class="icon"
+                      ><i class="flaticon-user-interface"></i
+                    ></span>
+                    <h5 class="title">Web Application UI Design</h5>
+                    <div class="text">
+                      Utilize our skilled designers to simplify company
+                      processes, efficiently create user journeys, and fully
+                      embrace your distinctive brand identity. To improve the
+                      user experience and give you an edge over the competition,
+                      we employ cutting-edge design methodologies
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Feature Block Six -->
+                <div class="feature-block-six">
+                  <div class="inner-box">
+                    <span class="icon"><i class="flaticon-front-end"></i></span>
+                    <h5 class="title">Custom Web App Development</h5>
+                    <div class="text">
+                      Accelerate digital transformation with custom web
+                      applications tailored to your company's specific
+                      requirements. We create powerful, scalable, and innovative
+                      online apps that let you see business value from the
+                      start.
+                    </div>
+                  </div>
+                </div>
+                <div class="feature-block-six">
+                  <div class="inner-box">
+                    <span class="icon"><i class="flaticon-verification"></i></span>
+                    <h5 class="title">Enterprise Software Planning</h5>
+                    <div class="text">
+                      Engage with our Engineering Managers to help transform
+                      your business efficiency goals, user pain points, and
+                      functionality requirements into a detailed and actionable
+                      software plan. Reduce project risk with a detailed, expertly designed software plan that puts your business goals first.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Feature Block Six -->
+                <div class="feature-block-six">
+                  <div class="inner-box">
+                    <span class="icon"><i class="flaticon-design"></i></span>
+                    <h5 class="title">E-commerce Website Development</h5>
+                    <div class="text">
+                      At Acesoft we deliver the most stable, secure, and
+                      versatile Industry solution for improving eCommerce
+                      experience. With our eCommerce development services, you
+                      can achieve infinite possibilities to Develop, Innovate,
+                      and Expand your business.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Image Column -->
+            <div class="image-column col-xl-6 col-lg-5 col-md-12 col-sm-12">
+              <div class="inner-column wow fadeInLeft">
+                <div class="image-box">
+                  <figure class="image-1 overlay-anim wow fadeInUp">
+                    <img
+                      src="./assets/Acesoft Website Images/Page 1 Enterprise Applications/Enterprise-Application vertical_img_1.jpg"
+                      alt=""
+                    />
+                  </figure>
+                  <figure class="image-2 overlay-anim wow fadeInRight">
+                    <img
+                      src="./assets/Acesoft Website Images/Page 1 Enterprise Applications/Enterprise-Application vertical_img_2.jpg"
+                      alt=""
+                    />
+                  </figure>
+                  <figure class="logo">
+                    <img src="images/logo-2.png" alt="" />
+                  </figure>
+                </div>
+              </div>
+              <div class="service-details-help">
+                <div class="help-shape-1"></div>
+                <div class="help-shape-2"></div>
+                <h2 class="help-title">Let's talk</h2>
+                <div class="help-icon">
+                  <span class="lnr-icon-phone-handset"></span>
+                </div>
+                <div class="help-contact">
+                  <p>Need help? Talk to an expert</p>
+                  <a href="tel:+1519 808 1000">+1519 808 1000</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!--Emd Why Choose Us -->
+
+      <!--Start Services Details-->
+      <section class="services-details">
+        <div class="auto-container">
+          <div class="row">
+            <!--Start Services Details Sidebar-->
+
+            <!--Start Services Details Content-->
+            <div class="col-xl-12 col-lg-12">
+              <div class="services-details__content">
+                <img
+                  src="./assets/Acesoft Website Images/Page 1 Enterprise Applications/Enterprise-Application-img-3.jpg"
+                  alt=""
+                />
+                <h3 class="mt-4">Service Overview</h3>
+                <p>
+                  Enterprise software and web application development play a
+                  pivotal role in aiding businesses to craft tailored software
+                  solutions, thereby improving their operations, fostering
+                  customer engagement, and streamlining internal processes. This
+                  comprehensive service encompasses the entire software
+                  development journey, from initial conceptualization and
+                  strategic planning to the phases of design, development,
+                  rigorous testing, seamless deployment, and continued
+                  post-launch maintenance.
+                </p>
+                <p>
+                  At Acesoft, our commitment is to harness contemporary software
+                  technologies to ensure the enduring quality of your
+                  application. In numerous enterprise web development endeavors,
+                  we harness Django, a robust open-source development framework
+                  rooted in Python, which facilitates seamless long-term
+                  development and maintenance.
+                </p>
+              </div>
+            </div>
+            <!--End Services Details Content-->
+          </div>
+        </div>
+      </section>
+      <!--End Services Details-->
+
+      <!-- Features Section -->
+      <section class="features-section">
+        <div class="bg bg-pattern-1"></div>
+        <div class="auto-container">
+          <div class="row align-items-center">
+            <!-- Content Column -->
+            <div class="content-column col-xl-5 col-lg-6 col-md-12">
+              <div class="inner-column wow fadeInRight">
+                <div class="sec-title">
+                  <span class="sub-title">Welcome to Acesoft</span>
+                  <h2>Unleash the power of latest technology</h2>
+                </div>
+
+                <div class="feature-block">
+                  <div class="inner-box">
+                    <div class="content">
+                      <span class="icon"><i class="fa fa-check"></i></span>
+                      <h5 class="title">Customization</h5>
+                      <div class="text">
+                        We adapt your application to your unique needs without
+                        requiring extensive coding or development work. Users
+                        can tailor the applications to their specific use cases
+                        to make it more efficient and user-friendly. Integrate
+                        with other software systems and services and allow data
+                        and functionality to be extended or shared with external
+                        tools.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="feature-block">
+                  <div class="inner-box">
+                    <div class="content">
+                      <span class="icon"><i class="fa fa-check"></i></span>
+                      <h5 class="title">Cost-Efficiency</h5>
+                      <div class="text">
+                        Careful planning, efficient resource management, and a
+                        commitment to achieving the required results within the
+                        allocated spending limits. Maximize your ROI while
+                        maintaining the desired level of performance, quality
+                        and functionality.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="feature-block">
+                  <div class="inner-box">
+                    <div class="content">
+                      <span class="icon"><i class="fa fa-check"></i></span>
+                      <h5 class="title">Customer Engagement</h5>
+                      <div class="text">
+                        A positive user experience not only benefits the
+                        end-users but also contributes to the overall success
+                        and competitiveness of the product or service. We keep
+                        our users actively involved, interested and satisfied
+                        with the application.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Content Column -->
+            <div class="image-column col-xl-7 col-lg-6 col-md-12 col-sm-12">
+              <div class="inner-column wow fadeInLeft">
+                <div class="image-box">
+                  <figure class="image">
+                    <img
+                      src="./assets/Acesoft Website Images/Page 1 Enterprise Applications/Enterprise-Application-img-4.jpg"
+                      alt=""
+                    />
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Offer Section -->
+
+
+
+      <!-- Main Footer -->
+      <footer class="main-footer">
+        <div class="bg-pattern"></div>
+        <div class="auto-container"></div>
+
+        <!--Widgets Section-->
+        <div class="widgets-section">
+          <div class="auto-container">
+            <div class="row">
+              <!--Footer Column-->
+              <div class="footer-column col-xl-3 col-lg-12 col-md-6">
+                <div class="footer-widget about-widget">
+                  <div class="logo">
+                    <a href="index.html"
+                      ><img src="images/logo.png" alt=""
+                    /></a>
+                  </div>
+                  <div class="text">Acesoft, Where Excellence Is Assured</div>
+                  <!-- <ul class="social-icon-two">
+                    <li>
+                      <a href="#"><i class="fab fa-twitter"></i></a>
+                    </li>
+                    <li>
+                      <a href="#"><i class="fab fa-facebook"></i></a>
+                    </li>
+                    <li>
+                      <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </li>
+                    <li>
+                      <a href="#"><i class="fab fa-instagram"></i></a>
+                    </li>
+                  </ul> -->
+                </div>
+              </div>
+
+              <!--Footer Column-->
+              <div class="footer-column col-xl-3 col-lg-4">
+                <div class="footer-widget links-widget">
+                  <h6 class="widget-title">Explore</h6>
+                  <ul class="user-links">
+                    <li><a href="page-service-details-AI.html">Artificial Intelligence</a></li>
+                    <li><a href="page-service-details-outsoursing.html">BPO</a></li>
+                    <li><a href="page-contact.html">Contact</a></li>
+
+                    <li><a href="page-service-details-customer-service.html">Customer Service</a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <!--Footer Column-->
+              <div class="footer-column col-xl-3 col-lg-4 col-md-4 col-sm-8">
+                <div class="footer-widget gallery-widget">
+                  <h6 class="widget-title">Office locations : 24 X 7 X 365 </h6>
+                  <img src="images/acesoft-locations.png" alt="Acesoft Inc Locations" width="300" height="275">
+  
+                </div>
+              </div>
+
+              <!--Footer Column-->
+              <div class="footer-column col-xl-3 col-lg-4">
+                <div class="footer-widget contacts-widget">
+                  <h6 class="widget-title">Contact</h6>
+                  <div class="text">
+                    200 Villagewalk Blvd Suite 304, London, ON N6G 0W8
+                  </div>
+                  
+                  <ul class="contact-info">
+                    <li>
+                      <i class="fa fa-envelope"></i>
+                      <a href="mailto:info@acesoft.ca">info@acesoft.ca</a><br />
+                    </li>
+                    <li>
+                      <i class="fa fa-phone-square"></i>
+                      <a href="tel:+1519 808 1000">+1519 808 1000</a><br />
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--Footer Bottom-->
+        <div class="footer-bottom">
+          <div class="auto-container">
+            <div class="inner-container">
+              <div class="copyright-text">
+                &copy; Copyright <span id="currentYear"></span> by <a href="index.html">Acesoft.ca</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!--End Main Footer -->
+    </div>
+    <!-- End Page Wrapper -->
+
+    <!-- Scroll To Top -->
+    <div class="scroll-to-top scroll-to-target" data-target="html">
+      <span class="fa fa-angle-up"></span>
+    </div>
+    <script>
+      var currentYear = new Date().getFullYear();
+      document.getElementById("currentYear").innerText = currentYear;
+    </script>
+    <script src="js/jquery.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.fancybox.js"></script>
+    <script src="js/jquery-ui.js"></script>
+    <script src="js/wow.js"></script>
+    <script src="js/appear.js"></script>
+    <script src="js/select2.min.js"></script>
+    <script src="js/swiper.min.js"></script>
+    <script src="js/owl.js"></script>
+    <script src="js/script.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+    <script>
+      // Your data array
+      var data = [
+        {
+          url: "contact.html",
+          keywords: ["Contactus", "contact", "get in touch"],
+        },
+        {
+          url: "ai.html",
+          keywords: ["AI", "Artificial", "Intelligence"],
+        },
+        // Add more pages as needed
+      ];
+
+      function performSearch() {
+        var searchTerm = $("#search-field").val().toLowerCase();
+
+        // Your logic to filter pages based on the search term
+        var matchingPages = data.filter(function (page) {
+          return page.keywords.some(function (keyword) {
+            return keyword.toLowerCase().includes(searchTerm);
+          });
+        });
+
+        // Display the matching pages (you can customize this part based on your needs)
+        if (matchingPages.length > 0) {
+          alert(
+            "Matching pages found. Redirecting to: " + matchingPages[0].url
+          );
+          // Redirect to the first matching page
+          window.location.href = matchingPages[0].url;
+        } else {
+          alert("No matching pages found.");
+        }
+
+        // Prevent form submission (you may adjust this based on your needs)
+        return false;
+      }
+    </script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W88WWLWD54"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-W88WWLWD54');
+</script>
+
+  </body>
+</html>
